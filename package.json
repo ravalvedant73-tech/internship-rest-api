@@ -1,0 +1,17 @@
+{
+  "name": "internship-api",
+  "version": "1.0.0",
+  "engines": { "node": ">=22.13" },
+  "description": "REST API for internship records (Node.js + Express + SQLite) - EdVyro Full Stack Task 2",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/seed.js",
+    "test": "node test/smoke.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

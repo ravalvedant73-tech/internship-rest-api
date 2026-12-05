@@ -1,0 +1,35 @@
+### Health
+GET http://localhost:3000/health
+
+### List
+GET http://localhost:3000/api/internships?page=1&limit=2
+
+### Filter + sort
+GET http://localhost:3000/api/internships?mode=Remote&applications_open=true&sort=duration_weeks&order=desc
+
+### Detail
+GET http://localhost:3000/api/internships/INT-008
+
+### Create
+POST http://localhost:3000/api/internships
+Content-Type: application/json
+
+{ "title": "Backend API Internship", "domain": "Node.js", "mode": "Remote", "duration_weeks": 8 }
+
+### Patch
+PATCH http://localhost:3000/api/internships/INT-008
+Content-Type: application/json
+
+{ "duration_weeks": 10 }
+
+### Delete
+DELETE http://localhost:3000/api/internships/INT-008
+
+### Validation error
+POST http://localhost:3000/api/internships
+Content-Type: application/json
+
+{ "title": "" }
+
+### Not found
+GET http://localhost:3000/api/internships/INT-999
